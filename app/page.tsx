@@ -53,10 +53,12 @@ const sentence = (s: string) => withStop(s.charAt(0).toUpperCase() + s.slice(1))
 
 function Hero() {
   const current = experience[0];
+  // Titles are separate entries, so the start date comes from the first title at the same company.
+  const joined = experience.filter((r) => r.company === current.company).at(-1) ?? current;
   const lead = profile.heroLead.replace("{years}", String(yearsOfExperience));
   const panel = [
     { label: "Role", value: `${current.role}, ${current.company}` },
-    { label: "Since", value: `${monthYear(current.start)} · ${remoteLabel(current.location)}` },
+    { label: `At ${current.company}`, value: `since ${monthYear(joined.start)} · ${remoteLabel(current.location)}` },
     ...profile.panel,
   ];
   const glance = [

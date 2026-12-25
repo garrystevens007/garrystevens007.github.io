@@ -13,7 +13,7 @@
     "skills": [
       { "name": "RESTful APIs", "level": 90, "since": "2022-02-01" },
       { "name": "MVC Pattern", "level": 85, "since": "2022-02-01" },
-      { "name": "Java EE", "level": 80, "since": "2022-02-01" },
+      { "name": "Java EE / Jakarta EE", "level": 80, "since": "2022-02-01" },
       { "name": "Spring", "level": 60, "since": "2023-05-01" }
     ]
   },
@@ -33,6 +33,16 @@
       { "name": "JUnit", "level": 80, "since": "2022-02-01" },
       { "name": "Mockito", "level": 75, "since": "2023-05-01" },
       { "name": "SonarQube", "level": 75, "since": "2022-02-01" }
+    ]
+  },
+  {
+    "category": "AI & LLM",
+    "accent": "primary",
+    "skills": [
+      { "name": "MCP server integration" },
+      { "name": "AI skills & plugins" },
+      { "name": "AI-assisted development" },
+      { "name": "LLM API integration" }
     ]
   },
   {

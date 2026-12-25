@@ -1,13 +1,14 @@
 {
   "name": "Garry Stevens",
-  "title": "Backend Engineer",
+  "title": "Backend Software Engineer",
   "location": "South Jakarta, Indonesia",
   "email": "stevens.garrys@gmail.com",
   "availability": "Open to opportunities",
-  "summary": "Backend Engineer with hands-on experience building and maintaining enterprise-grade Java applications. Experienced in designing RESTful services, working with relational databases, and improving system reliability in production environments. Strong focus on data integrity, performance optimization, and writing maintainable, testable code. Comfortable working in distributed teams and owning features end-to-end.",
-  "heroLead": "Backend engineer with {years}+ years on enterprise Java: REST services, relational data and production reliability, owned end to end.",
+  "summary": "Java Backend Engineer with 5 years of experience building and supporting enterprise applications for a UK-based global ERP software company and Samsung R&D, promoted from Associate to Software Engineer at Unit4. Skilled in Java / Jakarta EE, Spring, RESTful API design, SQL performance tuning (PostgreSQL, MySQL), Elasticsearch and CI/CD with Jenkins and Azure DevOps. Drives AI integration in the team workspace (MCP servers, AI skills and plugins), speeding up delivery of suitable user stories.",
+  "heroLead": "Backend engineer with {years}+ years on enterprise Java: REST services, relational data and production reliability, now bringing AI tooling into the team’s daily work.",
   "panel": [
     { "label": "Stack", "value": "Java · Jakarta EE · SQL" },
+    { "label": "AI", "value": "MCP · AI skills & plugins" },
     { "label": "Search", "value": "Elasticsearch" },
     { "label": "Based", "value": "South Jakarta · UTC+7" }
   ],
@@ -16,6 +17,7 @@
   "areasOfExpertise": [
     "Enterprise backend development",
     "REST API design & system integration",
+    "AI integration & developer productivity",
     "Application security & secure coding",
     "Legacy system modernization",
     "SQL query optimization",

@@ -37,7 +37,7 @@ commit, push; GitHub Actions rebuilds and redeploys. Files can be edited on gith
 ```
 content/
 ├── profile.json          name, title, summary, email, availability, areas of expertise, socials, resume URL
-├── experience.json        roles, newest first (displayed in array order)
+├── experience.json        roles, newest first (displayed in array order); one entry per title, worded as in the published CV
 ├── education.json
 ├── skills.json            categories and skill names (the site shows names only; `level`/`since` are used by the resume script)
 ├── certifications.json    cards in the Credentials section

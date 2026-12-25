@@ -4,10 +4,35 @@
     "company": "Unit4",
     "location": "United Kingdom, Remote",
     "type": "full-time",
-    "start": "2023-05-01",
+    "start": "2025-04-01",
     "end": null,
-    "period": "May 2023 — Present",
-    "summary": "Backend engineering on enterprise ERP modules — REST API development in Java, production incident resolution, security hardening, and code-quality work across a large legacy codebase.",
+    "period": "Apr 2025 — Present",
+    "summary": "AI integration and developer productivity for a distributed ERP team, alongside secure backend work in Java.",
+    "skills": [
+      "Java",
+      "MCP",
+      "AI skills & plugins",
+      "AI-assisted development",
+      "SonarQube",
+      "Azure DevOps",
+      "Secure coding"
+    ],
+    "bullets": [
+      "Integrated AI tooling into the team development workspace, including the SonarQube MCP server and custom AI skills and plugins that automate repetitive engineering tasks for the team.",
+      "Shortened delivery of suitable user stories through AI-assisted development workflows.",
+      "Prototyped DevOps automation running SonarQube quality checks in Azure DevOps pipelines before pull requests are merged.",
+      "Strengthened credential handling and authentication components across the API and database layers in line with secure coding standards."
+    ]
+  },
+  {
+    "role": "Associate Software Engineer",
+    "company": "Unit4",
+    "location": "United Kingdom, Remote",
+    "type": "full-time",
+    "start": "2023-05-01",
+    "end": "2025-04-01",
+    "period": "May 2023 — Apr 2025",
+    "summary": "Backend engineering on enterprise ERP modules: REST API development in Java, production incident resolution, security hardening and code quality.",
     "skills": [
       "Java",
       "SQL",
@@ -21,12 +46,12 @@
       "WildFly"
     ],
     "bullets": [
-      "Strengthened credential handling and authentication components across the API and database layers in line with secure coding standards.",
-      "Developed and maintained enterprise REST APIs in Java for ERP modules, delivering backend enhancements end-to-end while ensuring backward compatibility.",
-      "Investigated and resolved production incidents across business-critical systems, performing root-cause analysis to prevent recurrence.",
-      "Investigated and optimized SQL queries to improve performance of data-intensive workflows.",
-      "Improved code maintainability and reliability by addressing SonarQube findings and strengthening unit test coverage (JUnit, Mockito).",
-      "Contributed to CI/CD workflows using Jenkins and Azure DevOps; applications deployed on WildFly."
+      "Developed and maintained enterprise REST APIs in Java for ERP modules used by global clients, delivering backend features end-to-end while preserving backward compatibility.",
+      "Refactored authentication-related components to align with secure coding standards, strengthening the product's overall security posture.",
+      "Investigated and resolved production incidents in business-critical systems, performing root-cause analysis to prevent recurrence.",
+      "Analysed and optimised SQL queries to improve the performance of data-intensive workflows.",
+      "Improved maintainability by resolving SonarQube findings (e.g. cognitive complexity) and increasing unit test coverage with JUnit and Mockito.",
+      "Contributed to CI/CD pipelines with Jenkins and Azure DevOps (sprints, pull requests, code reviews); applications deployed on WildFly."
     ]
   },
   {
@@ -37,7 +62,7 @@
     "start": "2022-02-01",
     "end": "2023-04-30",
     "period": "Feb 2022 — Apr 2023",
-    "summary": "Built an internal platform for AI training workflows from the ground up — REST API design in Java, Elasticsearch relevance tuning, and containerised development environments.",
+    "summary": "Built an internal platform for AI training workflows from the ground up: REST API design in Java, Elasticsearch relevance tuning, and containerised development environments.",
     "skills": [
       "Java",
       "MVC Pattern",
@@ -48,27 +73,30 @@
       "Maven"
     ],
     "bullets": [
-      "Designed and developed an internal web platform to support AI training workflows, building ~10 RESTful API endpoints from scratch using Java (MVC pattern) and structured DTO layers.",
-      "Modeled database interactions and implemented backend logic to support seamless collaboration with frontend engineers.",
+      "Designed and built an internal web platform supporting AI training workflows, developing ~10 RESTful API endpoints from scratch in Java using MVC architecture and structured DTO layers.",
       "Implemented and fine-tuned Elasticsearch indexing and relevance scoring to improve search accuracy and data retrieval performance.",
-      "Containerized services using Docker to ensure consistent development environments.",
-      "Improved code maintainability by addressing static analysis findings (cognitive complexity and code smells).",
-      "Worked in an Agile environment using Jira and Kanban for iterative delivery."
+      "Modelled database interactions and backend logic in close collaboration with frontend engineers.",
+      "Containerised services with Docker to ensure consistent development environments; addressed static analysis findings to reduce code smells.",
+      "Delivered work iteratively in an Agile team using Jira and Kanban."
     ]
   },
   {
-    "role": "Academy Instructor",
+    "role": "Java Instructor",
     "company": "Course-Net Indonesia",
-    "location": "Jakarta, Hybrid",
-    "type": "full-time",
+    "location": "Jakarta, Freelance",
+    "type": "freelance",
     "start": "2019-02-01",
     "end": "2022-01-31",
     "period": "Feb 2019 — Jan 2022",
-    "summary": "Taught Java programming as part of Indonesia's national upskilling program, designing curriculum and hands-on projects for job readiness.",
-    "skills": ["Java", "Git", "SQL"],
+    "summary": "Taught Java programming as part of Indonesia's national digital upskilling programme, with a curriculum and hands-on projects aimed at job readiness.",
+    "skills": [
+      "Java",
+      "Git",
+      "SQL"
+    ],
     "bullets": [
-      "Delivered Java programming training to 500+ students as part of Indonesia's national upskilling program.",
-      "Designed structured curriculum and hands-on projects to improve job readiness."
+      "Taught Java programming to 500+ students as part of Indonesia's national digital upskilling programme.",
+      "Designed a structured curriculum and hands-on projects to improve job readiness; translated complex technical concepts for non-technical audiences."
     ]
   }
 ]

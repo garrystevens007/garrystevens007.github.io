@@ -57,7 +57,7 @@ export type Role = {
   bullets: string[];
 };
 
-type Skill = { name: string; level: number; since: string };
+type Skill = { name: string; level?: number; since?: string };
 
 export type SkillCategory = { category: string; skills: Skill[] };
 
