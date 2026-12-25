@@ -93,9 +93,10 @@ the "All certifications on LinkedIn" link covers the rest. Cards with a `verifyU
 # Privacy Decisions (explicit, don't silently reverse these)
 
 - **No phone number** anywhere on the site or in the downloadable resume.
-- The resume PDF is regenerated without the phone number by [scripts/build_resume.py](scripts/build_resume.py)
-  (`pip install -r scripts/requirements.txt && python scripts/build_resume.py public/resume/Garry-Stevens-Resume.pdf`).
-  The original PDF in `resource/` is gitignored and never published.
+- The resume PDF is the owner's own CV (2027 Q1, since 2026-12-26) as a **web copy**: the phone number is removed from
+  the file itself and the employer bullets follow "Employer confidentiality". Never publish the original CV as is;
+  make the same web copy of every new one. [scripts/build_resume.py](scripts/build_resume.py) built the previous
+  resume from `content/`; do not write its output over this file.
 
 # Deployment
 

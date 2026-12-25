@@ -9,9 +9,13 @@
 # download consistent with the public Contact section, which also excludes
 # the phone number.
 #
+# NOT the published resume since 2026-12-26: public/resume/Garry-Stevens-Resume.pdf
+# is a web copy of the owner's own CV (see "Privacy Decisions" in agents.md), so
+# write the output of this script somewhere else.
+#
 # Usage:
 #   pip install -r scripts/requirements.txt
-#   python scripts/build_resume.py public/resume/Garry-Stevens-Resume.pdf
+#   python scripts/build_resume.py resume-from-content.pdf
 import json
 import sys
 from pathlib import Path

@@ -3,7 +3,7 @@
 // assert helpers below turn a typo'd enum value into a clear build error), and derives what the pages import.
 //
 // To update content: edit the relevant file under content/, commit, push. The GitHub Actions workflow rebuilds and
-// redeploys. scripts/build_resume.py reads the same profile/experience/education/skills JSON for the resume PDF.
+// redeploys. scripts/build_resume.py can build a plain resume from the same JSON; the published PDF is the owner's CV.
 import profileJson from "@/content/profile.json";
 import educationJson from "@/content/education.json";
 import experienceJson from "@/content/experience.json";
