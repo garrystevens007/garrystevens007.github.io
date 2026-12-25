@@ -78,11 +78,11 @@
       '<div style="flex:1;min-width:0"><div class="ms-h" style="font-size:18px">So far you have spent <span style="color:' + c.pr + '">Rp 2.26 m</span> in November, 67% of your budget.</div><div style="color:' + c.mu + ';margin-top:4px">Biggest driver: rent, Rp 750k on 1 Nov.</div></div>' +
       '<span style="padding:5px 11px;border-radius:99px;background:#F5B83D;color:#1F1A17;font-size:11.5px;font-weight:800">Safe today ' + rp(safe) + '</span></div>';
     var stats = [
-      ['Spent so far in November', 'Rp 2.262.500', 100, c.acc, 'card Rp 1.31 m · QRIS/cash Rp 952k'],
-      ['Budget used', '67%', 67, c.acc, 'Budget Rp 3.400.000 · Rp 1.14 m left<br>Safe to spend today: ' + rp(safe) + '/day for 13 days'],
-      ['vs average month', '−18%', 82, c.ok, 'Average Rp 2.759.000 by this day'],
-      ['Fixed / variable', '43% / 57%', 43, c.acc, 'Rp 964.990 fixed · Rp 1.297.510 variable'],
-      ['Goal progress', '64%', 64, c.ok, 'Bali trip · target Jul 2027']
+      ['Personal spending so far in November', 'Rp 2.262.500', 100, c.acc, 'card Rp 1.31 m · QRIS/cash Rp 952k'],
+      ['Safe to spend', rp(safe), 33, c.ok, 'a day for 13 days<br>Rp 1.14 m left of Rp 3.400.000'],
+      ['vs usual month', '−18%', 82, c.ok, 'Average Rp 2.759.000 by this day'],
+      ['Bills to come', 'Rp 1.01 m', 100, c.bar, 'Internet, music and phone<br>Already set aside'],
+      ['Goals', '64%', 64, c.ok, 'Bali trip · target Jul 2027']
     ];
     h += '<div style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px">' + stats.map(function (s) {
       return '<div style="' + card(c, 'padding:14px;display:flex;flex-direction:column;gap:6px;min-height:150px') + '"><span style="font-size:11px;color:' + c.mu + '">' + s[0] + '</span><span style="font-size:22px;font-weight:800;font-variant-numeric:tabular-nums">' + s[1] + '</span><span style="height:4px;border-radius:99px;background:' + c.track + ';overflow:hidden"><span style="display:block;height:100%;width:' + s[2] + '%;background:' + s[3] + '"></span></span><span style="font-size:10.5px;color:' + c.mu + '">' + s[4] + '</span></div>';

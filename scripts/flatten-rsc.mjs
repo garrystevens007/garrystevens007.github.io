@@ -1,6 +1,6 @@
 // Runs after `next build` (npm "postbuild"). Next 16's static export writes the RSC payload of a dynamic segment
-// nested (out/cases/dompi/__next.cases/$d$slug/__PAGE__.txt), while the client router fetches the flat name
-// (out/cases/dompi/__next.cases.$d$slug.__PAGE__.txt). Without the flat copy every client navigation and prefetch
+// nested (out/cases/momoni/__next.cases/$d$slug/__PAGE__.txt), while the client router fetches the flat name
+// (out/cases/momoni/__next.cases.$d$slug.__PAGE__.txt). Without the flat copy every client navigation and prefetch
 // to a case study 404s and falls back to a full page load. This copies each nested file to its flat name.
 import { copyFileSync, existsSync, readdirSync, statSync } from "node:fs";
 import { join, relative, sep } from "node:path";

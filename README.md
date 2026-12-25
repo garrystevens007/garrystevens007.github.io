@@ -1,6 +1,6 @@
 # Garry Stevens: portfolio
 
-A professional portfolio in an editorial, consulting-style layout: experience, case studies (Dompi first),
+A professional portfolio in a quiet, precise layout: experience, case studies (Momoni first),
 capabilities, credentials and contact. Live at https://garrystevens007.github.io/.
 
 See [agents.md](agents.md) for the design rules, content architecture and decisions.

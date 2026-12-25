@@ -57,12 +57,12 @@ coverage) and was deleted. Numbers come from the CV or from measured facts (Momo
 2. Put images in `public/images/cases/<slug>/` as WebP: desktop shots 1920×1200, phone shots 780×1688.
 3. The page `/cases/<slug>/` is generated at build time (`generateStaticParams`); nothing else to register.
 
-## Momoni, formerly Dompi (case study 01)
+## Momoni (case study 01)
 
-The owner's own product (repo `finance-tracker-app`, private), renamed and redesigned from **Dompi** to **Momoni** in
-Nov 2026. "Dompi" now appears only where it is deliberate: the "Formerly Dompi" pill, the "From Dompi to Momoni" brand
-story, the footnote "(formerly Dompi)", the old-mark image label, and the `/cases/dompi/` → `/cases/momoni/` redirect
-page. Mockups are app-UI renders on **invented English demo data** ("Dina"). `tryApp: true` shows "I'd like to try
+The owner's own product (repo `finance-tracker-app`, private). **The product is called Momoni, only Momoni** (owner's
+decision, 2026-12-25): no earlier name, "formerly" note or rename story anywhere on the site. The one leftover is the
+folder `public/cases/dompi/`, a redirect without visible old name, so links shared before keep working.
+Mockups are app-UI renders on **invented English demo data** ("Dina"). `tryApp: true` shows "I'd like to try
 Momoni": a `mailto:` with a ready message (`tryAppMailto` in `lib/data.ts`) and a LinkedIn link; the owner grants
 access personally. Never link Momoni's source code.
 
@@ -144,7 +144,7 @@ with a static export.
 - `npm run build` and `npm run lint` pass.
 - Checked in the browser on the exported site (`out/`), light and dark, desktop and phone width: no horizontal
   scroll, no console errors, no 404s.
-- No invented figures; no phone number; no Dompi source links.
+- No invented figures; no phone number; no Momoni source links.
 
 <!-- BEGIN:nextjs-agent-rules -->
 

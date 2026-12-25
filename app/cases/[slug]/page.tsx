@@ -26,7 +26,7 @@ function Block({ title, children }: { title: string; children: React.ReactNode }
   return (
     <section className="grid gap-4 border-t border-rule py-10 md:grid-cols-[220px_1fr] md:gap-10">
       <h2 className="text-2xl font-semibold tracking-[-0.02em] text-ink">{title}</h2>
-      <div>{children}</div>
+      <div className="min-w-0">{children}</div>
     </section>
   );
 }
@@ -53,7 +53,7 @@ function DesignDecisions({ design }: { design: NonNullable<CaseStudy["design"]> 
   );
 }
 
-// From Dompi to Momoni. These cards keep a light background even in dark mode, because Momo is a black cat and the
+// The brand cards keep a light background even in dark mode, because Momo is a black cat and the
 // brand rule is "on dark grounds, Momo sits on a peach disc or a light tile". Text colours are fixed to Momoni ink.
 const BRAND_CARD = "rounded-2xl border border-[#EBDDD3] bg-white p-[22px] text-[#1F1A17] dark:bg-[#FFF1EA]";
 const BRAND_LABEL = "text-xs font-semibold uppercase tracking-[0.14em] text-[#5E534C]";
@@ -71,15 +71,6 @@ function MomoniBrand({ brand }: { brand: CaseBrand }) {
         <div className={BRAND_CARD}>
           <p className={BRAND_LABEL}>Logo</p>
           <div className="mt-4 flex items-end gap-4">
-            {brand.logo.before && (
-              <figure>
-                <Image src={brand.logo.before.src} alt="" width={512} height={512} className="h-16 w-auto" />
-                <figcaption className="mt-2 text-[13px] text-[#5E534C]">{brand.logo.before.label}</figcaption>
-              </figure>
-            )}
-            <span aria-hidden="true" className="pb-6 text-2xl text-[#B5531A]">
-              →
-            </span>
             <figure>
               <Image src={brand.logo.mark.src} alt="" width={200} height={214} className="h-16 w-auto" />
               <figcaption className="mt-2 text-[13px] text-[#5E534C]">{brand.logo.mark.label}</figcaption>
@@ -193,18 +184,6 @@ export default async function CasePage({ params }: Props) {
           {study.title}
         </h1>
         <p className="mt-5 max-w-[62ch] text-lg text-ink-2 sm:text-xl">{study.headline}</p>
-        {study.formerly && (
-          <p className="mt-[18px] inline-flex items-center gap-2 rounded-full border border-rule bg-card py-1.5 pl-1.5 pr-3 text-[13px] text-ink-2">
-            <Image
-              src="/images/cases/momoni/brand/momoni-mark.svg"
-              alt=""
-              width={200}
-              height={214}
-              className="h-6 w-auto"
-            />
-            Formerly {study.formerly} · renamed and redesigned in {study.year}
-          </p>
-        )}
         <dl className="mt-8 flex flex-wrap gap-x-10 gap-y-4 text-sm">
           {meta.map((m) => (
             <div key={m.label}>

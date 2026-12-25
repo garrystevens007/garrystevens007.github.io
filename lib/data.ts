@@ -83,12 +83,11 @@ export type TileVisual =
   | { type: "code"; lines: { method?: string; path?: string; note?: string }[] }
   | { type: "figure"; value: string; label: string };
 
-// A brand case (From Dompi to Momoni): the rename story, the logo lockup, the palette and Momo's expressions.
+// A brand case: the story, the logo lockup, the palette and Momo's expressions.
 export type CaseBrand = {
   title: string;
   story: string[];
   logo: {
-    before?: { src: string; label: string };
     mark: { src: string; label: string };
     lockup: { src: string; alt: string; label: string };
   };
@@ -111,8 +110,6 @@ export type ProductPage = {
 export type CaseStudy = {
   slug: string;
   title: string;
-  // Previous product name, shown as a "Formerly …" pill under the headline.
-  formerly?: string;
   headline: string;
   organisation: string;
   year: string;

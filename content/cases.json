@@ -2,19 +2,18 @@
   {
     "slug": "momoni",
     "title": "Momoni: a privacy-first personal finance product",
-    "formerly": "Dompi",
     "headline": "From blank page to daily use in two weeks, without sending anyone's finances to the cloud",
     "organisation": "Personal product",
     "year": "2026",
-    "summary": "A desktop finance app that turns bank statements, receipts and chat messages into a monthly plan, while every rupiah of personal data stays on the user's own computer.",
+    "summary": "A desktop finance app that turns bank statements, bank emails, receipts and chat messages into a monthly plan, while every rupiah of personal data stays on the user's own computer.",
     "role": "Product owner, UX/UI designer, architect, engineer",
-    "timeline": "Sep – Nov 2026",
+    "timeline": "Sep – Dec 2026",
     "delivery": "AI-assisted (Claude Code, Claude Design)",
     "status": "Private project · in active development",
     "tags": ["Rust", "Tauri 2", "React · TypeScript", "Encrypted SQLite", "Cloudflare Workers · D1", "Telegram Bot API", "Java · Spring Boot (v1)", "Claude Design"],
     "stats": [
-      { "value": "~70k", "label": "lines of production code across Rust, TypeScript and Java", "short": "lines of production code" },
-      { "value": "~890", "label": "automated tests guarding parsing, money maths and sync", "short": "automated tests" },
+      { "value": "~110k", "label": "lines of production code across Rust, TypeScript and Java", "short": "lines of production code" },
+      { "value": "~1,700", "label": "automated tests guarding parsing, money maths and sync", "short": "automated tests" },
       { "value": "23×", "label": "faster cold start after re-platforming (6.9 s → 0.3 s)", "short": "faster cold start" },
       { "value": "100%", "label": "of the financial history kept on the device; cloud backups are encrypted with a key only the user holds" }
     ],
@@ -24,14 +23,15 @@
     ],
     "approach": [
       { "title": "Privacy by architecture, not policy", "body": "The database is encrypted on the device and its keys live in the operating system's keystore. The cloud only relays new entries and stores backups it cannot read." },
-      { "title": "Meet the user where money moves", "body": "Credit card statement PDFs are parsed automatically, QRIS receipts arrive from an iPhone shortcut, and purchases can be logged by chatting with a Telegram bot (\"coffee 25k\")." },
+      { "title": "Meet the user where money moves", "body": "Credit card statement PDFs are parsed automatically, bank email alerts are read from the user's own mailbox with read-only access, QRIS receipts arrive from an iPhone shortcut, and purchases can be logged by chatting with a Telegram bot (\"coffee 25k\")." },
       { "title": "From tracking to decisions", "body": "A pay-yourself-first plan splits each payday into fixed costs, emergency fund, retirement and goals, and turns what is left into a daily \"safe to spend\" figure." },
-      { "title": "Staged delivery with an AI pair", "body": "I wrote the specification as 20 numbered stages with explicit quality and security gates. AI accelerated implementation; I owned the architecture, the security review and the QA sign-off at every stage." }
+      { "title": "Staged delivery with an AI pair", "body": "I wrote the specification as numbered stages with explicit quality and security gates. AI accelerated implementation; I owned the architecture, the security review and the QA sign-off at every stage." }
     ],
     "design": {
       "intro": "I designed every screen before it was built, explored several directions on a design canvas, and wrote each decision down with the reason, so the build could follow it without guessing.",
       "points": [
-        { "title": "One number first", "body": "The dashboard opens with a single sentence from Momo and the figure people actually ask for: how much is still safe to spend today. Flow and Calendar sit one tab away for when they want the detail." },
+        { "title": "One number first", "body": "The dashboard answers the question people actually ask: how much is safe to spend a day. The card shows its working too, budget minus spent minus the bills still to come, so the number can be checked instead of trusted." },
+        { "title": "Only spending counts as spending", "body": "Investments, the mortgage, business costs and transfers between own accounts are kept apart from personal spending, and a split bill counts only the user's own share. A month with a large investment no longer looks like overspending." },
         { "title": "Statement check as a merge", "body": "A BCA statement is compared with what Momoni already recorded, like reviewing a pull request: every difference must be resolved before the month can be saved, so totals always match the bank to the rupiah." },
         { "title": "Honest budget pace", "body": "Instead of a blanket \"budget safe\", the budget shows what is left per day including today, and a plain status: on track, spending fast, almost out, or over." },
         { "title": "The app suggests, the user decides", "body": "The payday plan proposes how to split income, but nothing changes until the user applies it, with undo. Momoni never moves money: the user transfers it and ticks it off." },
@@ -40,13 +40,12 @@
       ]
     },
     "brand": {
-      "title": "From Dompi to Momoni",
+      "title": "The Momoni brand",
       "story": [
-        "The product started as Dompi, a wallet logo in solid orange. As the app grew from a tracker into something people check every day, it needed a character rather than an icon. Momoni is built around Momo, a tuxedo cat based on a real cat near my house who shows up every morning asking for food. That habit is the idea: Momo shows up every day and reminds you to check on your money.",
-        "The new mark keeps the wallet, so the change reads as an evolution: Momo peeks out of it with white paws on the edge."
+        "Something people check every day needs a character rather than an icon. Momoni is built around Momo, a tuxedo cat based on a real cat near my house who shows up every morning asking for food. That habit is the idea: Momo shows up every day and reminds you to check on your money.",
+        "The mark puts that idea in one picture: Momo peeks out of an orange wallet with white paws on the edge."
       ],
       "logo": {
-        "before": { "src": "/images/cases/momoni/brand/dompi-mark.svg", "label": "Dompi" },
         "mark": { "src": "/images/cases/momoni/brand/momoni-mark.svg", "label": "Momoni mark" },
         "lockup": { "src": "/images/cases/momoni/brand/momoni-lockup.svg", "alt": "Momoni logo: Momo the cat peeking out of an orange wallet, next to the Momoni wordmark", "label": "Lockup · Plus Jakarta Sans 800" }
       },
@@ -57,7 +56,7 @@
         { "name": "Orange", "hex": "#F2762E", "share": 6 },
         { "name": "Amber", "hex": "#F5B83D", "share": 2 }
       ],
-      "paletteNote": "Dompi was orange everywhere. Momoni takes Momo's black and white as the base and keeps orange as a 6% accent. Text on orange is always ink (6.1:1); white on orange fails contrast.",
+      "paletteNote": "Momoni takes Momo's black and white as the base and keeps orange as a 6% accent. Text on orange is always ink (6.1:1); white on orange fails contrast.",
       "expressions": [
         { "name": "Happy", "when": "Greeting, onboarding", "src": "/images/cases/momoni/brand/momo-senang-avatar.svg" },
         { "name": "Reminding", "when": "Bills, reminders", "src": "/images/cases/momoni/brand/momo-ngingetin-avatar.svg" },
@@ -76,18 +75,19 @@
     },
     "impact": [
       { "title": "In daily use", "body": "Running on real personal finances since the first release, with the data carried safely through a full platform rewrite." },
-      { "title": "Re-platformed for speed", "body": "Moving from a Java + embedded PostgreSQL desktop to an in-process Rust core in Tauri cut cold start from 6.9 s to 0.3 s, install size from 254 MB to 16 MB, and memory from 833 MB to 439 MB." },
-      { "title": "Built to keep growing", "body": "A private project I keep developing, against a staged roadmap that runs from storage and security foundations to importing statements from more banks." }
+      { "title": "Re-platformed for speed", "body": "Moving from a Java + embedded PostgreSQL desktop to an in-process Rust core in Tauri cut cold start from 6.9 s to 0.3 s, and memory from 833 MB to 439 MB. The installed app went from 254 MB to 32 MB, PDF engine included." },
+      { "title": "Improved every week", "body": "24 documented versions between October and December 2026, from bank account statements and multi-bank import to split bills, reversal detection and a year in review." },
+      { "title": "Built to keep growing", "body": "A private project I keep developing, against a staged roadmap that runs from storage and security foundations to deeper support for more banks." }
     ],
     "hero": {
-      "desktop": { "src": "/images/cases/momoni/desktop-dashboard.webp", "alt": "Momoni desktop dashboard: a briefing sentence from Momo, five key figures, daily spending and where the money went" },
+      "desktop": { "src": "/images/cases/momoni/desktop-dashboard.webp", "alt": "Momoni desktop dashboard: a briefing sentence from Momo, personal spending, what is safe to spend a day with its working, the month against a usual one, bills to come and a goal" },
       "phone": { "src": "/images/cases/momoni/phone-record.webp", "alt": "Momoni Telegram bot: typing coffee 25k records the purchase and replies with what is safe to spend today" }
     },
     "gallery": [
-      { "src": "/images/cases/momoni/desktop-flow.webp", "alt": "Flow tab with a Sankey chart from payment method to category", "caption": "Flow: from card and QRIS/cash to every category, this month against the average, and a \"what if I cut back?\" simulation.", "device": "desktop" },
+      { "src": "/images/cases/momoni/desktop-flow.webp", "alt": "Flow tab with a Sankey chart from how it was paid to each category", "caption": "Flow: from how you paid to every category, this month against the average, and a \"what if I cut back?\" simulation.", "device": "desktop" },
       { "src": "/images/cases/momoni/desktop-statement-check.webp", "alt": "Statement check comparing Momoni with a BCA statement line by line", "caption": "Statement check: Momoni against the BCA statement, line by line. Every difference is resolved before saving.", "device": "desktop" },
       { "src": "/images/cases/momoni/desktop-plan.webp", "alt": "Payday plan splitting income into bills, savings and spending", "caption": "Payday plan: bills, then savings, then free spending. The user moves the money and ticks it off.", "device": "desktop" },
-      { "src": "/images/cases/momoni/desktop-transactions.webp", "alt": "Transactions list grouped by date with filters", "caption": "Transactions: card, QRIS, transfers and cash in one list, with saved views and export.", "device": "desktop" },
+      { "src": "/images/cases/momoni/desktop-transactions.webp", "alt": "Transactions list grouped by date with filters", "caption": "Transactions: every payment in one list, with saved views, filters, search and export.", "device": "desktop" },
       { "src": "/images/cases/momoni/desktop-calendar.webp", "alt": "Calendar of the pay cycle with upcoming bills", "caption": "Calendar: every day of the pay cycle, with the bills still to come.", "device": "desktop" },
       { "src": "/images/cases/momoni/desktop-dashboard-dark.webp", "alt": "Dashboard in dark mode", "caption": "Dark mode: the same Overview, with Momo on a peach disc so the black cat stays visible.", "device": "desktop" },
       { "src": "/images/cases/momoni/phone-remind.webp", "alt": "Telegram bot sending a 9 pm reminder and a budget nudge", "caption": "Telegram bot: a 9 pm reminder and a nudge at 80% of a budget.", "device": "phone" },
@@ -95,7 +95,7 @@
     ],
     "diagram": "momoni",
     "tryApp": true,
-    "footnote": "Screens show invented demo data. Momoni (formerly Dompi) is a private project; its source code is not public and access to the app is personal."
+    "footnote": "Screens show invented demo data. Momoni is a private project; its source code is not public and access to the app is personal."
   },
   {
     "slug": "ai-training-platform",
